@@ -14,4 +14,8 @@ Course materials archive for **UTP Electrical & Electronic Engineering (EE) — 
 
 All files are organised as `UTP EE First Year First Sem/<Course>/<Category>/`.
 
+## Past-Year Exam Papers Compilation
+
+`Final_UTP_Complete_Compilation.html` — UTPedia past-year exam papers (2009–2026) for Circuit Theory, Engineering Mathematics I and Introduction to Oil & Gas, with direct links to every UTPedia record.
+
 > Notes: marks/coursework records, online quizzes and video lectures are not included.
